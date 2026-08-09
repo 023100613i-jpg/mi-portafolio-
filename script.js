@@ -3,17 +3,20 @@ const proyectos = [
   {
     titulo: "Sistema de Inventario",
     tech: "HTML, CSS, JS",
-    desc: "CRUD básico con LocalStorage"
+    desc: "CRUD básico con LocalStorage",
+    imagen: "assets/proyecto-1.png"
   },
   {
     titulo: "Clon de Calculadora",
     tech: "JavaScript puro",
-    desc: "Operaciones matemáticas con eval seguro"
+    desc: "Operaciones matemáticas con eval seguro",
+    imagen: "assets/proyecto-2.png"
   },
   {
     titulo: "Dashboard de Clima",
     tech: "Fetch API + OpenWeather",
-    desc: "Consume API REST pública"
+    desc: "Consume API REST pública",
+    imagen: "assets/proyecto-3.png"
   }
 ];
 
