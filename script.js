@@ -25,6 +25,7 @@ function renderizarProyectos() {
     const card = document.createElement('article');
     card.className = 'card-proyecto';
     card.innerHTML = `
+    <img src="${proyecto.imagen}" alt="${proyecto.titulo}" style="width: 100%; height: 150px; object-fit: cover;">
       <h3>${proyecto.titulo}</h3>
       <span class="tech">${proyecto.tech}</span>
       <p>${proyecto.desc}</p>
