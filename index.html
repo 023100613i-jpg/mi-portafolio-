@@ -5,34 +5,91 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Portafolio – Ingeniería de Sistemas</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
   <header>
     <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#inicio"><i class="fas fa-home"></i> Inicio</a>
+      <a href="#proyectos"><i class="fas fa-code"></i> Proyectos</a>
+      <a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a>
     </nav>
   </header>
 
   <main>
     <section id="inicio" class="hero">
-        <img src="assets/foto-perfil.jpg" alt="Foto de Astrit" style="width: 150px; border-radius: 50%; margin-bottom: 1rem;">
-      <h1>Hola, soy Astrit Fernanda Luza Grajeda</h1>
-      <p>Estudiante de Ingeniería de Sistemas</p>
-      <button id="btn-ver-mas">Ver más</button>
+      <div class="hero-content">
+        <img src="assets/foto-perfil.jpg" alt="Foto de Astrit" class="foto-perfil">
+        <h1>Hola, soy Astrit Fernanda Luza Grajeda</h1>
+        <p class="subtitulo">Estudiante de Ingeniería de Sistemas</p>
+        <div class="hero-badges">
+          <span class="badge"><i class="fas fa-code"></i> Desarrolladora Web</span>
+          <span class="badge"><i class="fas fa-database"></i> Apasionada por la tecnología</span>
+        </div>
+        <button id="btn-ver-mas" class="btn-principal">
+          <i class="fas fa-arrow-down"></i> Ver más
+        </button>
+      </div>
     </section>
 
-    <section id="proyectos">
-      <h2>Mis Proyectos</h2>
-      <div class="grid-proyectos">
-        <!-- Los proyectos se inyectan desde JS -->
+    <section id="proyectos" class="seccion">
+      <div class="contenedor">
+        <h2 class="titulo-seccion"><i class="fas fa-folder-open"></i> Mis Proyectos</h2>
+        <div class="grid-proyectos">
+          <!-- Los proyectos se inyectan desde JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion contacto">
+      <div class="contenedor">
+        <h2 class="titulo-seccion"><i class="fas fa-address-card"></i> Contacto</h2>
+        <div class="contacto-grid">
+          <div class="contacto-info">
+            <div class="contacto-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:023100613i@uandina.edu.pe">023100613i@uandina.edu.pe</a>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Teléfono</h4>
+                <a href="tel:+51986195166">+51 986 195 166</a>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Cusco, Perú</p>
+              </div>
+            </div>
+          </div>
+          <form class="contacto-form" id="form-contacto">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu email" required>
+            <textarea rows="4" placeholder="Mensaje..." required></textarea>
+            <button type="submit" class="btn-principal">
+              <i class="fas fa-paper-plane"></i> Enviar mensaje
+            </button>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 – Todos los derechos reservados</p>
+    <div class="footer-content">
+      <p>&copy; 2026 – Todos los derechos reservados</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
   </footer>
 
   <script src="script.js"></script>
